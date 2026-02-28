@@ -1,0 +1,42 @@
+body {
+	padding: 2rem;
+	font-family: -apple-system, BlinkMacSystemFont, "Arial", sans-serif;
+}
+
+h1 {
+	font-size: 16px;
+	margin-top: 0;
+}
+
+p {
+	color: rgb(107, 114, 128);
+	font-size: 15px;
+	margin-bottom: 10px;
+	margin-top: 5px;
+}
+
+.card {
+	max-width: 620px;
+	margin: 0 auto;
+	padding: 16px;
+	border: 1px solid lightgray;
+	border-radius: 16px;
+}
+
+.card p:last-child {
+	margin-bottom: 0;
+}
+
+/* Imagem da seção 'Sobre' — corta um pouco topo e base para enquadrar melhor */
+.about-img {
+	width: 80%; /* reduzido em 20% */
+	height: 192px; /* reduzido em 20% (240 -> 192) */
+	object-fit: cover; /* garante o corte mantendo proporção */
+	object-position: center; /* centraliza o corte verticalmente */
+	display: block;
+	margin: 0 auto; /* centraliza a imagem quando tiver largura menor que o container */
+}
+
+@media (max-width: 768px) {
+	.about-img { height: 112px; /* 140 -> 112 (20% menor) */ }
+}
